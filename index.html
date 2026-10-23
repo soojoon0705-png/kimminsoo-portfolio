@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111311">
+  <meta name="description" content="김민수 · kimminsoo — 영상 색보정 포트폴리오. Selected work, films and frames.">
+  <title>kimminsoo — Color Grading Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111311'/%3E%3Ctext x='8' y='44' font-family='Arial' font-size='36' fill='%23e9e9df'%3Ekm%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=hero-20261023">
+  <script defer src="projects.js?v=roles-20261023"></script>
+  <script defer src="app.js?v=roles-20261023"></script>
+</head>
+<body>
+  <a class="skip-link" href="#work" data-ko="작업으로 바로가기" data-en="Skip to work">작업으로 바로가기</a>
+  <header class="site-header" id="header">
+    <a class="wordmark" href="#" aria-label="kimminsoo home">kimminsoo<span class="wordmark-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work" data-ko="작업" data-en="Work">작업</a>
+      <a href="#about" data-ko="소개" data-en="About">소개</a>
+      <div class="language-switch" aria-label="Language"><button data-lang="ko" class="active" aria-pressed="true">KO</button><span>/</span><button data-lang="en" aria-pressed="false">EN</button></div>
+    </nav>
+  </header>
+
+  <main id="home-view">
+    <section class="hero" aria-label="Showreel">
+      <img class="hero-poster" src="assets/portfolio/selected/05-thumbnail.webp" alt="" fetchpriority="high">
+      <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/portfolio/selected/05-thumbnail.webp" aria-label="김민수 쇼릴 / kimminsoo showreel"><source src="assets/portfolio/showreel-background.mp4" type="video/mp4"></video>
+      <div class="hero-shade"></div>
+      <div class="hero-topline mono"><span>COLOR GRADING<br>PORTFOLIO — 2026</span><span class="hero-status"><i></i><span data-ko="김민수의 포트폴리오" data-en="Portfolio of Kim Minsoo">김민수의 포트폴리오</span></span></div>
+      <div class="hero-title"><h1>kimminsoo<span>.</span></h1></div>
+      <div class="hero-bottom"><button class="watch-button" id="watch-reel"><span class="play-icon">▶</span><span data-ko="쇼릴 보기" data-en="Watch showreel">쇼릴 보기</span><span class="mono">↗</span></button></div>
+      <button class="hero-pause" id="hero-pause" aria-label="배경 영상 일시정지">Ⅱ</button>
+
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading"><h2>Selected<br><span>work.</span></h2><div class="section-caption"><span class="mono" id="work-count">01 — 07</span><p data-ko="영상의 흐름과 한 장의 밀도." data-en="Films in motion. Frames in detail.">영상의 흐름과 한 장의 밀도.</p></div></div>
+
+      <div class="projects" id="project-grid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-label mono">A LITTLE ABOUT</div>
+      <div class="about-content"><h2><span data-ko="김민수" data-en="kimminsoo">김민수</span><br><span class="muted">kimminsoo.</span></h2><p class="about-intro" data-ko="완성된 영상과 선별한 프레임으로 소개하는 김민수의 색보정 작업입니다." data-en="Color grading by kimminsoo. A selection of finished films and frames.">완성된 영상과 선별한 프레임으로 소개하는 김민수의 색보정 작업입니다.</p><div class="about-details"><div><span class="mono">FOCUS</span><p>Color Grading<br>DI Assistant</p></div><div><span class="mono">CONTACT</span><p><a href="mailto:soojoon0705@naver.com">soojoon0705@naver.com</a></p></div></div></div>
+    </section>
+    <footer><a href="#" class="footer-name">kimminsoo<span>↗</span></a><div class="footer-bottom mono"><span>© 2026 kimminsoo</span><span>FILMS & FRAMES</span><a href="#" data-ko="맨 위로 ↑" data-en="Back to top ↑">맨 위로 ↑</a></div></footer>
+  </main>
+
+  <main id="project-view" hidden></main>
+
+  <dialog id="video-dialog" class="video-dialog" aria-labelledby="video-title"><div class="dialog-top"><span class="mono" id="video-title">SHOWREEL — kimminsoo</span><button class="close-dialog" aria-label="닫기 / Close">✕</button></div><video id="modal-video" controls playsinline preload="none"></video><iframe id="youtube-video" hidden title="Film player" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="dialog-actions"><a id="youtube-fallback" hidden target="_blank" rel="noopener noreferrer" data-ko="YouTube에서 보기 ↗" data-en="Watch on YouTube ↗">YouTube에서 보기 ↗</a><button id="youtube-from-start" hidden data-ko="처음부터 재생" data-en="Play from beginning">처음부터 재생</button><p id="playback-status" role="status" aria-live="polite"></p></div></dialog>
+  <dialog id="image-dialog" class="image-dialog" aria-label="확대 이미지 / Full-size frame"><div class="dialog-top"><span class="mono" id="image-count"></span><button class="close-dialog" aria-label="닫기 / Close">✕</button></div><button class="image-prev" aria-label="이전 이미지 / Previous image">←</button><img id="full-image" alt=""><button class="image-next" aria-label="다음 이미지 / Next image">→</button><span class="lightbox-note mono">← → / ESC</span></dialog>
+</body>
+</html>
