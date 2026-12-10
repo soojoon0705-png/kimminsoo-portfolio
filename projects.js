@@ -1,40 +1,11 @@
 window.PORTFOLIO_PROJECTS = [
   {
     "id": "01",
-    "title": "헤이맨 – Photograph",
-    "youtube": "mGS9CV2tg8I",
-    "start": 0,
-    "year": 2024,
-    "layout": "wide",
-    "image": "portfolio/selected/07-thumbnail.webp",
-    "preview": "portfolio/project-07-preview.mp4",
-    "frames": [
-      "portfolio/selected/07-still-01.webp",
-      "portfolio/selected/07-still-02.webp",
-      "portfolio/selected/07-still-03.webp",
-      "portfolio/selected/07-still-04.webp",
-      "portfolio/selected/07-still-05.webp"
-    ],
-    "role": {
-      "ko": "DI",
-      "en": "DI"
-    },
-    "format": {
-      "ko": "MV",
-      "en": "MV"
-    },
-    "description": {
-      "ko": "잊히더라도 아름답게 남기고 싶은 순간이라는 곡의 정서에 맞춰, 낮의 옥상 장면을 바랜 필름 사진 같은 부드러운 톤으로 정리했다. 하늘과 배경의 채도는 누르고 인물 피부톤을 먼저 세워, 한 장의 사진처럼 기억되는 화면을 목표로 했다.",
-      "en": "Following the song's theme of moments worth keeping even as they fade, I graded the daytime rooftop scenes in a soft, faded-film tone. I pulled back saturation in the sky and background so skin tones lead, aiming for frames that feel like a remembered photograph."
-    }
-  },
-  {
-    "id": "02",
     "title": "핵전쟁시 대피 요령",
     "youtube": "u22hqFlNzQE",
     "start": 218,
     "year": null,
-    "layout": "",
+    "layout": "wide",
     "image": "portfolio/selected/01-thumbnail.webp",
     "preview": "portfolio/project-01-preview.mp4",
     "frames": [
@@ -59,12 +30,12 @@ window.PORTFOLIO_PROJECTS = [
     }
   },
   {
-    "id": "03",
+    "id": "02",
     "title": "Where You At",
     "youtube": "CdbX4fGJXQ0",
     "start": 0,
     "year": 2026,
-    "layout": "offset",
+    "layout": "",
     "image": "portfolio/selected/02-thumbnail.webp",
     "preview": "portfolio/project-02-preview.mp4",
     "frames": [
@@ -88,12 +59,12 @@ window.PORTFOLIO_PROJECTS = [
     }
   },
   {
-    "id": "04",
+    "id": "03",
     "title": "니 피가 좋아",
     "youtube": "azGs_i3dB4E",
     "start": 0,
     "year": 2026,
-    "layout": "wide",
+    "layout": "offset",
     "image": "portfolio/selected/03-thumbnail.webp",
     "preview": "portfolio/project-03-preview.mp4",
     "frames": [
@@ -119,12 +90,12 @@ window.PORTFOLIO_PROJECTS = [
     }
   },
   {
-    "id": "05",
+    "id": "04",
     "title": "난 모질고 어렵지만",
     "youtube": "L2ATXyft5ec",
     "start": 0,
     "year": 2024,
-    "layout": "",
+    "layout": "wide",
     "image": "portfolio/selected/04-thumbnail.webp",
     "preview": "portfolio/project-04-preview.mp4",
     "frames": [
@@ -148,12 +119,12 @@ window.PORTFOLIO_PROJECTS = [
     }
   },
   {
-    "id": "06",
+    "id": "05",
     "title": "발아",
     "youtube": "mpmYUZ5iNZg",
     "start": 1,
     "year": 2026,
-    "layout": "offset",
+    "layout": "",
     "image": "portfolio/selected/05-thumbnail.webp",
     "preview": "portfolio/project-05-preview.mp4",
     "frames": [
@@ -178,12 +149,12 @@ window.PORTFOLIO_PROJECTS = [
     }
   },
   {
-    "id": "07",
+    "id": "06",
     "title": "피의 오디션",
     "youtube": "I8MkQnMommw",
     "start": 0,
     "year": 2024,
-    "layout": "wide",
+    "layout": "offset",
     "image": "portfolio/selected/06-thumbnail.webp",
     "preview": "portfolio/project-06-preview.mp4",
     "frames": [
@@ -206,6 +177,35 @@ window.PORTFOLIO_PROJECTS = [
     "description": {
       "ko": "무대 조명과 인물의 색을 분리해 무대 위 에너지를 살렸다. 강한 컬러 조명 아래서도 얼굴이 묻히지 않도록 피부톤을 따로 잡았다.",
       "en": "I separated the stage lighting from the performers' color to keep the energy on stage. Skin tones were isolated so faces don't get lost under strong colored light."
+    }
+  },
+  {
+    "id": "07",
+    "title": "헤이맨 – Photograph",
+    "youtube": "mGS9CV2tg8I",
+    "start": 0,
+    "year": 2024,
+    "layout": "wide",
+    "image": "portfolio/selected/07-thumbnail.webp",
+    "preview": "portfolio/project-07-preview.mp4",
+    "frames": [
+      "portfolio/selected/07-still-01.webp",
+      "portfolio/selected/07-still-02.webp",
+      "portfolio/selected/07-still-03.webp",
+      "portfolio/selected/07-still-04.webp",
+      "portfolio/selected/07-still-05.webp"
+    ],
+    "role": {
+      "ko": "DI",
+      "en": "DI"
+    },
+    "format": {
+      "ko": "MV",
+      "en": "MV"
+    },
+    "description": {
+      "ko": "잊히더라도 아름답게 남기고 싶은 순간이라는 곡의 정서에 맞춰, 낮의 옥상 장면을 바랜 필름 사진 같은 부드러운 톤으로 정리했다. 하늘과 배경의 채도는 누르고 인물 피부톤을 먼저 세워, 한 장의 사진처럼 기억되는 화면을 목표로 했다.",
+      "en": "Following the song's theme of moments worth keeping even as they fade, I graded the daytime rooftop scenes in a soft, faded-film tone. I pulled back saturation in the sky and background so skin tones lead, aiming for frames that feel like a remembered photograph."
     }
   }
 ];
