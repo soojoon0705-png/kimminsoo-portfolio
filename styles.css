@@ -10,3 +10,6 @@
 
 /* Keep the showreel action aligned after removing the work shortcut. */
 .hero-bottom{justify-content:flex-end}
+.detail-info{display:grid;grid-template-columns:1fr auto;align-items:baseline;row-gap:26px}
+.detail-info .detail-desc{grid-column:1/-1;max-width:640px;font-size:15px;line-height:1.75;color:var(--fg);word-break:keep-all}
+@media(max-width:700px){.detail-info{grid-template-columns:1fr;row-gap:12px}.detail-info .detail-desc{margin-top:6px;font-size:14px}}
